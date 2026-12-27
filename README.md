@@ -28,4 +28,4 @@ CSS, and JavaScript.
 
 ## Author
 
-Created as part of my web development learning journey.
+Created as part of  web development learning journey.
